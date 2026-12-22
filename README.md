@@ -75,12 +75,3 @@ All paths start with `/api/v1`. Protected routes need `Authorization: Bearer <ac
 
 **Order statuses:** `pending`, `confirmed`, `preparing`, `ready`, `out_for_delivery`, `delivered`, `cancelled`. Customers can cancel only while `pending` or `confirmed`. The delivery fee and discount are currently 0.
 
-## Known issues
-1. **Critical:** `POST /auth/reset-test-password` needs no login, so anyone who knows an email can reset that account's password, including an admin's. Remove it before deploying.
-2. A customer disabled by an admin can re-enable the account through `/auth/reactivate`.
-3. Invalid input on cart, address and order routes returns 500 instead of 400.
-4. Orders use the prices saved in the cart, and option availability is not checked.
-5. Admins can move an order from any status to any other.
-6. Deleting a category or food does not handle the records that depend on it.
-7. `node_modules/` and `dist/` are committed. Add them to `.gitignore`.
-8. There are no automated tests.
