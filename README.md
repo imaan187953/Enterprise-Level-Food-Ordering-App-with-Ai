@@ -29,10 +29,6 @@ Create `backend/.env`:
 ```env
 PORT=5000
 MONGODB_URI=mongodb://127.0.0.1:27017/happy-hoppy-eats
-JWT_ACCESS_SECRET=change-me
-JWT_REFRESH_SECRET=change-me-too
-PEXELS_API_KEY=your-key
-CLIENT_URL=http://localhost:5173   # optional
 ```
 
 ```bash
